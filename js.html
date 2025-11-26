@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <h1>This is JS Demo</h1>
+   <p id="para-1">This is a paragraph</p>
+   <div id="div-1"></div>
+   <div id="div-2"></div>
+   <ol id="girls-list"></ol>
+   
+    <script>
+    
+        const para1=document.getElementById("para-1")
+        const div1=document.getElementById("div-1")
+        para1.style.backgroundColor="red"
+        para1.textContent ="This is new para from JS"
+
+        const myName="Shruti Shirsath"
+        const Occupation="Student"
+        const discription="Its a fun loving job"
+
+        const nameArr=["Sakshi", "Shruti", "Snehal"];
+        const girlList = document.getElementById("girls-list");
+        nameArr.forEach((girlName) => {
+            let li=document.createElement("li");
+            li.textContent = girlName
+            girlList.appendChild(li)
+        })
+
+        const div2=document.getElementById("div-2");
+        div2.style.border="2px solid red";
+        div2.innerHTML=`<h2>My name is ${myName}</h2>
+        <h3>I am working as ${Occupation}</h3>
+        <p>${discription}</p>`
+        div1.innerHTML="<h2>My name is " +myName+ " and i am a " +Occupation+"</h2>"
+
+    
+    </script>
+    <script src="index.js"></script>
+</body>
+</html>

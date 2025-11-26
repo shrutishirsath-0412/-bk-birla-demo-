@@ -1,0 +1,84 @@
+body{
+    background-color: rgb(220, 204, 55);
+
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    padding: 10px;
+    position: sticky;
+    top: 0px;
+    z-index: 2;
+    background-color: rgb(88, 179, 60);
+    align-items: center;
+}
+.left-nav{
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+.right{
+    display: flex; 
+    align-content: center;
+}
+.left-nav img{
+    width: 50px;
+    height: 50px;
+    border-radius: 10%;
+}
+.right button{
+    height: 40px;
+    background-color: #d11111f5;
+    border-radius: 10px; 
+    
+}
+.right {
+    height: 30px; 
+    gap: 15px;
+    font-size: 20px;
+    align-items: center;
+}
+
+    .card{
+        width:350px;
+        background-color: rgb(88, 179, 60);
+        border-radius:20px;
+        padding-bottom:20px;
+        overflow:hidden;
+        margin-top:30px;
+        position: relative;
+    }
+
+    .Heart-image{
+        width: 40px !important;
+     height: 40px !important;
+        position: absolute;
+        top:15px ;
+        right:15px ;
+        
+    }
+
+    .card img{
+        width:100%;
+        height:220px;
+        object-fit:cover;
+        border-radius:20px 20px 0 0;
+    }
+
+    .card h1{
+        color:white;
+        margin:15px;
+    }
+
+    .card p{
+        color:white;
+        margin:15px;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 20px;
+    }
+
+    

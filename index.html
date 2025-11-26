@@ -1,0 +1,151 @@
+var marks=85;
+if(marks <=35){
+    console.log("Failed")
+}
+else if(marks >=35 && marks <=60){
+    console.log("3rd Grade")
+}
+else if(marks >=60 && marks <=80){
+    console.log("2nd Grade")
+}
+else if(marks >=80 && marks <=100){
+    console.log("1st Grade")
+}
+else {
+    console.log("Not valid")
+}
+
+let numArr=[23, 2, 76, 22, 344, 244, 23];
+console.log(numArr[3])
+numArr[4]=0
+console.log(numArr);
+numArr.push(400)
+console.log(numArr);
+numArr.pop()
+console.log(numArr);
+
+for(let i=0; i<numArr.length; i++){
+    console.log(numArr[i]);
+}
+
+let num=[];
+console.log(num)
+for(let i=0; i<numArr.length; i++){
+    if(numArr [i]>20){
+        console.log(i)
+        num.push(numArr[i])
+    } 
+}
+  console.log(num)
+
+
+  let array=[1, 22, -4, 36, 37, 0, 48, -9]
+  console.log(array)
+  for(let i=0; i<array.length; i++){
+     console.log(array[i]);
+  }
+
+ let EvenArr=[];
+ for(let i=0; i<array.length; i++){
+    if(array[i] % 2 === 0 && array[i] >=0){
+        EvenArr.push(array[i])
+    }
+ }
+console.log(EvenArr);
+
+let OddArr=[];
+for(let i=0; i<array.length; i++){
+    if(array[i] % 2 !== 0 && array[i] >=0){
+        OddArr.push(array[i])
+    }
+}
+console.log(OddArr)
+
+let invalidArr=[]
+for(let i=0; i<array.length; i++){
+    if(array[i]<=0){
+        invalidArr.push(array[i])
+}
+}
+console.log(invalidArr)
+
+let studentObj={
+    name :"Shruti",
+    age : 27,
+    hobbies: ["read", "write"],
+    address:{
+        cith:"Bhandara",
+        state :"Maharastra",
+    },
+    "full name" : "Shruti Shirsath"
+}
+let studentName=studentObj.name
+console.log("studentName", studentName);
+
+studentObj.age=21
+studentObj.marks=81
+
+let studentHobby=studentObj.hobbies
+studentHobby.push("reels")
+studentObj.hobbies= studentHobby
+studentObj.hobbies.push("coding")
+console.log(studentObj);
+console.log(studentObj["full name"]);
+
+let studentAddress = studentObj.address
+console.log(studentAddress)
+studentAddress.pincode=421505
+console.log(studentAddress);
+
+
+let studentData=[
+    {name:"Raj", age:21, gender:"Male"},
+    {name:"Srushti", age:25, gender:"Female"},
+    {name:"Prachi", age:17, gender:"Female"},
+    {name:"snehal", age:15, gender:"Female"},
+]
+
+let nameArr=[];
+for (let i=0; i<studentData.length; i++){
+    if(studentData[i].age>18){
+    nameArr.push(studentData[i]);
+    }
+}
+console.log(nameArr);
+
+
+function calArray(){
+let numArr=[23, 46, 3, 5, 65, 14, 78, 100];
+let max=numArr[0];
+for(let i=0; i<numArr.length; i++){
+    if(max<numArr[i]){
+        max = numArr[i]
+    }
+}
+return max;
+}
+const maxVal=calArray([23, 46, 3, 5, 65, 14, 78, 100])
+console.log(maxVal);
+
+//create a function //Arr, target//newArr =value>target
+
+function targetArray(arr, target){
+let resultarr=[];
+for(let i=0; i<arr.length; i++){
+    if(arr[i]>target){
+        resultarr.push(arr[i])
+    }
+}
+return resultarr
+}
+let newArr=targetArray([41, 40, 24, 6, 9, 10, 30, 25, 12], 20)
+console.log(newArr)
+
+//arrow function is a annonomus fuction
+function sum(a, b){
+    return a+b
+}
+
+const sumTwo=(a, b) => a + b
+console.log(sumTwo(34, 56));
+
